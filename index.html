@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>itszack.official</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: url("background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+/* Discord Button */
+.discord-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #5865F2;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.discord-btn:hover {
+    background: #4752c4;
+    transform: scale(1.05);
+}
+
+/* Hero */
+header {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: rgba(0,0,0,0.45);
+}
+
+header h1 {
+    font-size: 4.5rem;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 1.3rem;
+    opacity: 0.85;
+}
+
+/* Sections */
+.section {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.glass-box {
+    background: rgba(0,0,0,0.65);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 40px;
+    max-width: 850px;
+    width: 100%;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    animation: fadeUp 1s ease;
+}
+
+.glass-box h2 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+.glass-box p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    opacity: 0.95;
+}
+
+/* Services List */
+.services {
+    margin-top: 20px;
+}
+
+.services li {
+    margin-bottom: 15px;
+    list-style: none;
+    padding-left: 25px;
+    position: relative;
+}
+
+.services li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #00e6ff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: rgba(0,0,0,0.7);
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 3rem;
+    }
+
+    .glass-box {
+        padding: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<a class="discord-btn" href="https://discord.gg/SwAaJBpkq7" target="_blank">
+My Discord Server
+</a>
+
+<header>
+    <div>
+        <h1>itszack.official</h1>
+        <p>Cyber Security • Coding • Discord Development<br>Scroll down to learn more</p>
+    </div>
+</header>
+
+<section class="section">
+    <div class="glass-box">
+        <h2>About Me</h2>
+        <p>
+            Hi, I’m <strong>Zack</strong> 👋<br><br>
+            I’m passionate about <strong>cyber security</strong>, <strong>coding</strong>, and building powerful online communities.
+            I enjoy learning how systems work, how to secure them, and how to create tools that make Discord servers
+            more efficient, professional, and fun.<br><br>
+            I specialize in creating modern Discord bots, setting up organized servers,
+            and helping communities grow safely with proper permissions, moderation systems,
+            and clean layouts. I’m always learning new technologies and improving my skills every day.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="glass-box">
+        <h2>My Services</h2>
+        <p>
+            I provide high-quality Discord-related services tailored to your needs:
+        </p>
+
+        <ul class="services">
+            <li>Custom Discord bots (moderation, automation, utility, fun)</li>
+            <li>Professional Discord server setup & optimization</li>
+            <li>Roles, permissions, channels & category design</li>
+            <li>Security-focused server configuration</li>
+            <li>Community management tools & systems</li>
+            <li>Beginner-friendly support & guidance</li>
+        </ul>
+
+        <p style="margin-top:20px;">
+            📩 Add me on Discord: <strong>zack_boy11</strong>
+        </p>
+    </div>
+</section>
+
+<footer>
+© 2026 itszack.official • All rights reserved
+</footer>
+
+</body>
+</html>
